@@ -1,7 +1,7 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import { Section } from './ui/Section';
 import { Contact } from './Contact';
+import { Hero } from './Hero';
 
 const expertise = [{
   id: '01',
@@ -23,23 +23,11 @@ const expertise = [{
 
 export function ChatbotLanding() {
   return <main className="bg-black min-h-screen w-full text-white selection:bg-red-600 selection:text-white overflow-x-hidden">
-      <header className="relative min-h-screen w-full flex items-center justify-center overflow-hidden bg-black px-4 py-16 md:py-0">
-        <div className="absolute inset-0 bg-[radial-gradient(circle_at_center,_var(--tw-gradient-stops))] from-neutral-900/50 via-black to-black opacity-40" />
+      <Hero />
 
-        <motion.div initial={{
-        y: 100,
-        opacity: 0
-      }} animate={{
-        y: 0,
-        opacity: 1
-      }} transition={{
-        duration: 1,
-        ease: [0.16, 1, 0.3, 1]
-      }} className="relative z-10 max-w-4xl text-center space-y-6">
-          <p className="text-xs sm:text-sm md:text-base tracking-[0.4em] text-neutral-500 uppercase">
-            Chatbot & Automation Landing
-          </p>
-          <h1 className="text-[10vw] sm:text-[8vw] md:text-6xl lg:text-7xl font-black leading-[0.9] tracking-tight text-white">
+      <Section className="bg-black">
+        <div className="max-w-4xl space-y-6">
+          <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.05] text-white tracking-tight">
             AUTOMATION SHOULD FEEL HUMAN.
           </h1>
           <p className="text-base sm:text-lg md:text-xl leading-relaxed text-neutral-300">
@@ -48,8 +36,8 @@ export function ChatbotLanding() {
           <p className="text-base sm:text-lg md:text-xl leading-relaxed text-neutral-400">
             We prioritize reliability, customization, and measurable ROI: faster response times, higher booking rates, and cleaner lead capture.
           </p>
-        </motion.div>
-      </header>
+        </div>
+      </Section>
 
       <Section className="bg-black">
         <div className="space-y-6 mb-12">
