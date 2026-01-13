@@ -28,13 +28,13 @@ export function ChatbotLanding() {
       <Section className="bg-black">
         <div className="max-w-4xl space-y-6">
           <h1 className="text-4xl sm:text-5xl md:text-6xl font-bold leading-[1.05] text-white tracking-tight">
-            AUTOMATION SHOULD FEEL HUMAN.
+            WE BUILD CHATBOTS THAT INCREASE CONVERSION AND GROW REVENUE.
           </h1>
           <p className="text-base sm:text-lg md:text-xl leading-relaxed text-neutral-300">
-            The best systems don't sound like robots; they feel like a helpful teammate. We combine clear conversion-first flows with real integrations (Calendly, CRMs, payments, forms, and internal tools) so your automation doesn't just "chat"... it completes the job.
+            Modern Media designs and ships production AI assistants that respond instantly, qualify leads, answer questions, capture contact info, and book appointments—across Instagram DMs, WhatsApp, web chat, SMS, and voice.
           </p>
           <p className="text-base sm:text-lg md:text-xl leading-relaxed text-neutral-400">
-            We prioritize reliability, customization, and measurable ROI: faster response times, higher booking rates, and cleaner lead capture.
+            Built for teams that want faster replies, fewer missed leads, and measurable lift without adding headcount.
           </p>
         </div>
       </Section>

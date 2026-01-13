@@ -1,5 +1,6 @@
 import React, { useRef } from 'react';
 import { motion, useScroll, useTransform } from 'framer-motion';
+import { LogoTrack } from './LogoTrack';
 export function Hero() {
   const containerRef = useRef<HTMLDivElement>(null);
   const {
@@ -27,7 +28,7 @@ export function Hero() {
       }} transition={{
         duration: 1,
         ease: [0.16, 1, 0.3, 1]
-      }} className="text-[22vw] sm:text-[15vw] md:text-[12rem] lg:text-[16rem] font-black leading-[0.8] tracking-tighter text-white mix-blend-difference">
+      }} className="text-[11vw] sm:text-[7.5vw] md:text-[6rem] lg:text-[8rem] font-black leading-[0.8] tracking-tighter text-white mix-blend-difference">
           MODERN
           <br />
           <span className="text-transparent bg-clip-text bg-gradient-to-b from-white to-neutral-500">
@@ -76,6 +77,8 @@ export function Hero() {
             Built for companies that want faster execution, fewer leaks, and measurable lift without adding headcount.
           </p>
         </motion.div>
+
+        <LogoTrack />
       </motion.div>
 
     </div>;
